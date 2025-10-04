@@ -1,0 +1,11 @@
+.terraform*
+*.tfstate
+*.tfstate.backup
+*.log
+*terraform-pipeline/*
+*pipeline-github-actions/*
+aws-key*
+plan*
+*.log
+*.zip
+*.tar.gz
