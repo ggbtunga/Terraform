@@ -1,11 +1,21 @@
-.terraform*
+# Ignora a pasta de cache do Terraform
+.terraform/
+
+# Ignora arquivos de estado e backups
 *.tfstate
 *.tfstate.backup
+
+# Ignora arquivos de log
 *.log
-*terraform-pipeline/*
-*pipeline-github-actions/*
-aws-key*
+
+# Ignora arquivos de plano e chave
 plan*
-*.log
+aws-key*
+
+# Ignora arquivos compactados
 *.zip
 *.tar.gz
+
+# Ignora pastas específicas de pipelines
+terraform-pipeline/
+pipeline-github-actions/
